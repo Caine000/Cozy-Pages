@@ -1,0 +1,11 @@
+/vendor/
+/node_modules/
+var/
+.env.local
+.env.*.local
+/public/bundles/
+.idea/
+.vscode/
+.DS_Store
+/build/
+
